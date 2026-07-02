@@ -1,6 +1,6 @@
 # PokerBots — CFR Poker Solver
 
-A from-scratch implementation of **Counterfactual Regret Minimization** for two-player zero-sum imperfect-information poker, with a best-response / exploitability oracle and a K-Means card-abstraction pipeline.
+A from-scratch implementation of **Counterfactual Regret Minimization** for two-player zero-sum imperfect-information poker, with a best-response / exploitability oracle and a K-Means card-abstraction pipeline. 
 
 ## What's here
 

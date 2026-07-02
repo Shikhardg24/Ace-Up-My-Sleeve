@@ -37,7 +37,7 @@ def log_checkpoints(max_iter: int, n: int = 14):
     return [int(p) for p in pts]
 
 
-def converge(game, make_solver, max_iter, use_current=False):
+def converge(game, make_solver, max_iter, use_current=False): 
     s = make_solver()
     xs, ys = [], []
     done = 0

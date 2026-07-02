@@ -19,7 +19,7 @@ Two samplers are implemented, both running over a `CompiledTree`:
 
 Both are validated against the exact best-response oracle: on Kuhn they drive
 exploitability toward zero and recover the -1/18 game value, matching tabular
-CFR up to sampling noise.
+CFR up to sampling noise. 
 """
 from __future__ import annotations
 

@@ -22,7 +22,7 @@ from .equity import HandFeature
 
 
 def bucket_hands(feats: List[HandFeature], k: int = 8, seed: int = 0):
-    """Cluster hands into k buckets on (E[HS], E[HS^2]).
+    """Cluster hands into k buckets on (E[HS], E[HS^2]). 
 
     Returns (labels, model, scaler, X) where labels[i] is the bucket of
     feats[i]. Bucket ids are renumbered so that 0 is the weakest bucket

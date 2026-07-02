@@ -17,7 +17,7 @@ Definitions (two-player zero-sum)
   v0 = game value and v1 = -game value.
 
 The exact best response must choose ONE action per information set (not per
-history), so at each of p's info sets we aggregate the opponent+chance reach
+history), so at each of p's info sets we aggregate the opponent+chance reach 
 weights across every history in that info set before taking the argmax. That is
 the crux that separates a correct imperfect-information BR from a naive
 expectimax.

@@ -16,7 +16,7 @@ Rules (the canonical formulation; Southey et al. 2005, "Bayes' Bluff")
 Information sets: keyed by (own rank, public rank if revealed, betting history).
 Suits are collapsed because they are payoff-isomorphic -- a *lossless*
 abstraction. This yields exactly 288 information sets, verified by a tree walk
-in the tests.
+in the tests. 
 """
 from __future__ import annotations
 
